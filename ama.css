@@ -15,7 +15,7 @@
 }
 
 .logo{
-    background-image: url("E:/Amazon Project/amazonpic/amazon_logo.png");
+    background-image: url("./amazonpic/amazon_logo.png");
     height: 50px;
     width: 100px;
     background-size: cover;
@@ -111,7 +111,7 @@
 
 
 .hero-section{
-    background-image: url("E:/Amazon Project/amazonpic/hero_image.jpg");
+    background-image: url("./amazonpic/hero_image.jpg");
  
  
      height: 400px;
